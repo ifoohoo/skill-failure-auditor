@@ -3,7 +3,7 @@
   "familyId": "skill-failure-auditor",
   "platformId": "claude-code",
   "product": "skill-failure-auditor",
-  "version": "1.1.22",
+  "version": "1.1.23",
   "minClientVersion": "2.1.220",
   "deliveryMode": "claude_plugin",
   "pluginManifest": ".claude-plugin/plugin.json",
@@ -29,5 +29,5 @@
     }
   ],
   "projectionStatus": "projection_complete",
-  "projectionDigest": "439365aa2c389b773f5460382bedf90be7d972e0858a4f0fb3e026d5a33cf9b7"
+  "projectionDigest": "bdc37db6363ece18d6d220bac57460feac4f4b9bc87d458a751591162e2c40c8"
 }

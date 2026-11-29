@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.23 - 2026-11-30
+
+- 将核心入口 `plugin-src/core/SKILL.md` 重构为标准的四问中文结构（适用场景与不做边界、核心对象与输入输出契约、分步工序与脚本/子智能体分工、AI 首轮自审清单与完成判据），同时完整保留触发策略门禁与 2000 词元预算。
+- 更新 `scripts/build.mjs`，在构建四平台投影后同步在公开包根物化零软链的真实源技能副本 `packages/skill-failure-auditor/skills/skill-failure-auditor/`，使包根可直接通过原生插件软链供 Antigravity（AGY）等宿主挂载发现。
+- 同步重建 Claude Code、Codex、Kimi Code 与 WorkBuddy 四平台投影清单至 `1.1.23`。
+
 ## 1.1.22 - 2026-11-29
 
 - 修正 `usage-guide.md` 与 `CHANGELOG.md` 中 `audit-stb` 的产物契约枚举说明，严格区分对账报告 `verdict`（`PASS` / `PARTIAL_UNVERIFIABLE` / `FINDINGS` / `SUSPECTED_FABRICATION`，包封失配归入 `FM-27`）与标准 `professional-conclusion` 的 `outcome.code`（`FAILURE_DIAGNOSIS_CLEAR` / `FAILURE_DIAGNOSIS_INCOMPLETE` / `FAILURE_DIAGNOSIS_FINDINGS`），并统一中英文 `README` 中 `SETUP_CHECK` 对 `foundation-pin.json` `nodeRange`（`>=22.22.2 <23`）及 `PATH` 自动发现的描述。

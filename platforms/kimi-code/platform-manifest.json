@@ -3,7 +3,7 @@
   "familyId": "skill-failure-auditor",
   "platformId": "kimi-code",
   "product": "skill-failure-auditor",
-  "version": "1.1.22",
+  "version": "1.1.23",
   "minClientVersion": "0.31.0",
   "deliveryMode": "kimi_plugin",
   "authoritativeManifest": "kimi.plugin.json",
@@ -31,5 +31,5 @@
     }
   ],
   "projectionStatus": "projection_complete",
-  "projectionDigest": "195a22a74806796f569505de127a86d763a02261f789627e7dd354d15edb8438"
+  "projectionDigest": "b80d7896b18aa1e3c5ad82ee9f2e37d642140b6cbcaa64a558d35875cbaf9ec4"
 }
