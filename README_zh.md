@@ -4,7 +4,7 @@
 
 本项目集中解决两类工程问题：
 
-1. **识别“看似完成、实则未达标”的可靠性失效（`US-075`）**：审阅 Skill、Prompt、Agent 指令、工作流定义及其已经产生的运行日志和回执，排查把退出码 `0`、表面痕迹、同源职责自审或弱化断言当成验收通过的假完成问题。
+1. **识别“看似完成、实则未达标”的可靠性失效（`US-075` 与 `STB` 反伪造对账）**：审阅 Skill、Prompt、Agent 指令、工作流定义及其已经产生的运行日志和回执，排查把退出码 `0`、表面痕迹、同源职责自审或弱化断言当成验收通过的假完成问题；同时支持通过 `evaluation_tool.py audit-stb` 对密封 `SessionTraceBundle`（`STB`）执行“完成声明 vs 真实工具调用”离线核验并签发标准 `professional-conclusion`，以及通过 `export-repro-candidate`（`FB-2`）将命中伪造或缺陷的轨迹脱敏导出为需人工确认摘要的回归候选样例。
 2. **跨仓报错快速定责（`US-074`）**：当报错跨越宿主插件发现、`agent-method-registry`、`skill-family-foundation`、`artifact-graph`、`release-skill`、`skill-family-test`、外部领域技能插件（`domain-skill-plugin`）或具体业务技能时，通过只读 CLI `triage-symptom` 定位主责仓库并导出脱敏后的最小复现诊断包。
 
 ## 只读审计边界
@@ -16,7 +16,7 @@ SFA 是审计器，不是执行器。`static` 模式审阅静态定义，`runtim
 调用 `skill-failure-auditor` 时，入口按请求意图分流：
 
 - **帮助说明（`HELP`）**：介绍用途、输入要求、三种审计模式、跨仓归因入口、只读边界与最短调用方式，答复后直接结束，不创建审计文件。
-- **使用前提检查（`SETUP_CHECK`）**：只读核对当前 Python 3、`SFA_FOUNDATION_NODE` 绑定的无软链绝对实路径、与 `foundation-pin.json` 精确匹配的 Node.js 版本、输入材料可读性及尚不存在的新输出目录；如有缺失直接列出继续条件，不安装依赖或改动环境。
+- **使用前提检查（`SETUP_CHECK`）**：只读核对当前 Python 3、满足 `foundation-pin.json` `nodeRange`（`>=22.22.2 <23`）的无软链 Node.js 绝对实路径（优先读取 `SFA_FOUNDATION_NODE`，未设置时从 `PATH` 自动发现）、输入材料可读性及尚不存在的新输出目录；如有缺失直接列出继续条件，不安装依赖或改动环境。
 - **接入分析（`ADOPTION_ANALYSIS`）**：梳理当前工程已满足的条件、真实缺项及后续可选方案，不生成目标工程脚手架。
 - **可靠性失效诊断（`AUDIT`）**：通过适用性门禁后，依次完成规则锁校验、28 条规则路由、证据分片全覆盖核验、机器结果校验与中文报告渲染。
 

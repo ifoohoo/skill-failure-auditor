@@ -4,8 +4,8 @@ Read-only reliability auditor and cross-repository symptom triage toolkit for LL
 
 `skill-failure-auditor` (SFA) focuses on two recurring engineering problems across an agent skill family:
 
-1. **Preventing fake completion (`US-075`)** — catching workflows that look finished on the surface (exit code `0`, non-empty files, self-review by the same role, weakened assertions, or unverified evidence shards) while the real user goal remains unmet.
-2. **Cross-repository symptom attribution (`US-074`)** — pinpointing the primary responsible repository when an error spans host discovery, `agent-method-registry`, `skill-family-foundation`, `artifact-graph`, `release-skill`, `skill-family-test`, external domain skill plugins (`domain-skill-plugin`), or a domain business skill, without mutating the target workspace.
+1. **Preventing fake completion (`US-075` and `STB` anti-fabrication)** — catching workflows that look finished on the surface (exit code `0`, non-empty files, self-review by the same role, weakened assertions, or unverified evidence shards) while the real user goal remains unmet, plus offline `audit-stb` verification on sealed `SessionTraceBundle` (`STB`) records and `FB-2` sanitized regression-candidate export (`export-repro-candidate`).
+2. **Cross-repository symptom attribution (`US-074`)** — pinpointing the primary responsible repository when an error spans host discovery, `agent-method-registry`, `skill-family-foundation`, `artifact-graph`, `release-skill`, `skill-family-test`, external domain skill plugins (`domain-skill-plugin`), or a domain business skill, without mutating the target project.
 
 **One authoritative core, four platform projections:** Claude Code, Codex, Kimi Code, and WorkBuddy/CodeBuddy. Every projection carries identical `FM-01`…`FM-28` rules, schemas, evidence tools, symptom triage scripts, and fail-closed validation semantics. Platform differences are limited to installation manifests, discovery paths, and client version constraints.
 
@@ -28,7 +28,7 @@ Active trials belong to an independent evaluator that freezes raw evidence first
 The `skill-failure-auditor` entry routes requests into four intents:
 
 - **Help (`HELP`)** — explains purpose, required inputs, the three audit modes, read-only boundaries, cross-repository symptom triage, prerequisites, and minimal invocation, then exits without creating audit artifacts.
-- **Setup check (`SETUP_CHECK`)** — inspects Python, the `SFA_FOUNDATION_NODE` canonical real path (no symlinks) and exact Node.js pin match, input availability, and a non-existent output directory without installing or modifying anything.
+- **Setup check (`SETUP_CHECK`)** — inspects Python 3, a canonical real-path Node.js binary (from `SFA_FOUNDATION_NODE` when set, or discovered automatically from `PATH`) satisfying `foundation-pin.json` `nodeRange` (`>=22.22.2 <23`), input availability, and a non-existent output directory without installing or modifying anything.
 - **Adoption analysis (`ADOPTION_ANALYSIS`)** — reports satisfied prerequisites, remaining gaps, and trade-offs without scaffolding or mutating the target project.
 - **Reliability failure audit (`AUDIT`)** — runs the applicability gate, deterministic rule selection, chunk coverage verification, schema/domain result validation, and Markdown report rendering.
 

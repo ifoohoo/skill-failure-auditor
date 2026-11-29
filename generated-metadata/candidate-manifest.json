@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0",
-  "version": "1.1.20",
+  "version": "1.1.22",
   "product": "skill-failure-auditor",
   "publicRepo": "ifoohoo/skill-failure-auditor",
   "fileCount": 690,
   "files": [
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "9f037543cc9bc66855521c8d2132e404d4057eb0533c14515a898541ae1da8ec",
+      "sha256": "9dc293b61317d166830f5a76857002d29849e61690e78e604d215f6994b0d699",
       "source": "skill-failure-auditor/.claude-plugin/plugin.json"
     },
     {
       "path": ".codebuddy-plugin/plugin.json",
-      "sha256": "55526e54c84243e10f2b5a509b9eb0933473497ad2e20a217ea958e6fbbce618",
+      "sha256": "a7d7a0ca2a6fad35489f3762dcf2408d7e070c2c5ad57ab3b17388237bb41dc1",
       "source": "skill-failure-auditor/.codebuddy-plugin/plugin.json"
     },
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "5aac53787f5c8b8e5f148b0dce705f8a8256583cc2f66b1917cfc8a10989d2b7",
+      "sha256": "59c7ccdf84088321c3bd0df6802ef60d75b2e9756392ebba7d6b7fa259d343d3",
       "source": "skill-failure-auditor/.codex-plugin/plugin.json"
     },
     {
@@ -27,12 +27,12 @@
     },
     {
       "path": ".kimi-plugin/plugin.json",
-      "sha256": "80de50ebc54614cbf60169493aba9cae0fcfa933c6fa63a4eae9c2b0a7debcb4",
+      "sha256": "fea15b213d8c0221b65b970dc70aeea7929b71616a8680aa535f851abab9e8e7",
       "source": "skill-failure-auditor/.kimi-plugin/plugin.json"
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "f093df4a3063fc356c97a987a28503b26d820d8d9883c84e7a9f1a3255c70814",
+      "sha256": "4ca97aadc0a7a468c3a2baae7af2bd07b565bc65cbbcb445fd5667c2c3c62039",
       "source": "skill-failure-auditor/CHANGELOG.md"
     },
     {
@@ -52,12 +52,12 @@
     },
     {
       "path": "README.md",
-      "sha256": "1a511d81854938d872c8f34049e0a95e168921dd08beac4f1a56c138cd4411fc",
+      "sha256": "938d07d0b99e188b7436c2ba0796f10c447ba51e9aa8b608354b8c92b7ea352d",
       "source": "skill-failure-auditor/README.md"
     },
     {
       "path": "README_zh.md",
-      "sha256": "3997ff62734d2a9d97305e09ad9f10b37f947c0ea7eec015d8dc45ed61599101",
+      "sha256": "5a84c64cd5568416146e17dd0512dea8a5623f89381edb3df06c7ad03fd6cd3c",
       "source": "skill-failure-auditor/README_zh.md"
     },
     {
@@ -157,22 +157,22 @@
     },
     {
       "path": "kimi.plugin.json",
-      "sha256": "61a3f1b5a52969a98ed5ed2881f925520a89674a50d259d1b18a4239a82783a0",
+      "sha256": "f59f926f312d9e1a7ae8dfabab0b3553732cc62604a066841435c4cb7edbcffa",
       "source": "skill-failure-auditor/kimi.plugin.json"
     },
     {
       "path": "package.json",
-      "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+      "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
       "source": "skill-failure-auditor/package.json"
     },
     {
       "path": "platforms/build-manifest.json",
-      "sha256": "76693488e4d9f11d9d1be7dab4807a201456563812346d5eaa327b19657637a6",
+      "sha256": "dabc84a604eb9db74e9d8997be35c29791b03b8d7e83fff676d644e28a2b6c58",
       "source": "skill-failure-auditor/generated/platforms/build-manifest.json"
     },
     {
       "path": "platforms/claude-code/platform-manifest.json",
-      "sha256": "829b71929152e8b38954d8533f094b390c3a179da42237a5c93fc913ec6bd184",
+      "sha256": "4b4c5b5f00cdc8637b346055723a50745d6da7f30018de9341bb297d462a5828",
       "source": "skill-failure-auditor/generated/platforms/claude-code/platform-manifest.json"
     },
     {
@@ -182,7 +182,7 @@
     },
     {
       "path": "platforms/claude-code/skill/.claude-plugin/plugin.json",
-      "sha256": "9f037543cc9bc66855521c8d2132e404d4057eb0533c14515a898541ae1da8ec",
+      "sha256": "9dc293b61317d166830f5a76857002d29849e61690e78e604d215f6994b0d699",
       "source": "skill-failure-auditor/generated/platforms/claude-code/skill/.claude-plugin/plugin.json"
     },
     {
@@ -562,7 +562,7 @@
     },
     {
       "path": "platforms/claude-code/skill/package.json",
-      "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+      "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
       "source": "skill-failure-auditor/generated/platforms/claude-code/skill/package.json"
     },
     {
@@ -637,7 +637,7 @@
     },
     {
       "path": "platforms/claude-code/skill/references/usage-guide.md",
-      "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+      "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
       "source": "skill-failure-auditor/generated/platforms/claude-code/skill/references/usage-guide.md"
     },
     {
@@ -692,12 +692,12 @@
     },
     {
       "path": "platforms/codex/.codex-plugin/plugin.json",
-      "sha256": "5aac53787f5c8b8e5f148b0dce705f8a8256583cc2f66b1917cfc8a10989d2b7",
+      "sha256": "59c7ccdf84088321c3bd0df6802ef60d75b2e9756392ebba7d6b7fa259d343d3",
       "source": "skill-failure-auditor/generated/platforms/codex/.codex-plugin/plugin.json"
     },
     {
       "path": "platforms/codex/platform-manifest.json",
-      "sha256": "8e6366b508431c27622f1c56b8c12048410712b53a9e51393944cb30a28746ca",
+      "sha256": "de5acf1fbb228e19cbd170524a60e7d97f4252c742853f8938cc6cfff0214ad4",
       "source": "skill-failure-auditor/generated/platforms/codex/platform-manifest.json"
     },
     {
@@ -1082,7 +1082,7 @@
     },
     {
       "path": "platforms/codex/skill/package.json",
-      "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+      "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
       "source": "skill-failure-auditor/generated/platforms/codex/skill/package.json"
     },
     {
@@ -1157,7 +1157,7 @@
     },
     {
       "path": "platforms/codex/skill/references/usage-guide.md",
-      "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+      "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
       "source": "skill-failure-auditor/generated/platforms/codex/skill/references/usage-guide.md"
     },
     {
@@ -1212,17 +1212,17 @@
     },
     {
       "path": "platforms/kimi-code/.kimi-plugin/plugin.json",
-      "sha256": "80de50ebc54614cbf60169493aba9cae0fcfa933c6fa63a4eae9c2b0a7debcb4",
+      "sha256": "fea15b213d8c0221b65b970dc70aeea7929b71616a8680aa535f851abab9e8e7",
       "source": "skill-failure-auditor/generated/platforms/kimi-code/.kimi-plugin/plugin.json"
     },
     {
       "path": "platforms/kimi-code/kimi.plugin.json",
-      "sha256": "61a3f1b5a52969a98ed5ed2881f925520a89674a50d259d1b18a4239a82783a0",
+      "sha256": "f59f926f312d9e1a7ae8dfabab0b3553732cc62604a066841435c4cb7edbcffa",
       "source": "skill-failure-auditor/generated/platforms/kimi-code/kimi.plugin.json"
     },
     {
       "path": "platforms/kimi-code/platform-manifest.json",
-      "sha256": "497ee3e9d9674f069f16e98a53a6e526d6926acd6ad1be7a40464d9bdace7ca1",
+      "sha256": "cecd6194e158bc2ea9dcf4a1dae72a861790d160b5c36fab42fc040d445f97d6",
       "source": "skill-failure-auditor/generated/platforms/kimi-code/platform-manifest.json"
     },
     {
@@ -1607,7 +1607,7 @@
     },
     {
       "path": "platforms/kimi-code/skill/package.json",
-      "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+      "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
       "source": "skill-failure-auditor/generated/platforms/kimi-code/skill/package.json"
     },
     {
@@ -1682,7 +1682,7 @@
     },
     {
       "path": "platforms/kimi-code/skill/references/usage-guide.md",
-      "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+      "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
       "source": "skill-failure-auditor/generated/platforms/kimi-code/skill/references/usage-guide.md"
     },
     {
@@ -1737,12 +1737,12 @@
     },
     {
       "path": "platforms/workbuddy/.codebuddy-plugin/plugin.json",
-      "sha256": "55526e54c84243e10f2b5a509b9eb0933473497ad2e20a217ea958e6fbbce618",
+      "sha256": "a7d7a0ca2a6fad35489f3762dcf2408d7e070c2c5ad57ab3b17388237bb41dc1",
       "source": "skill-failure-auditor/generated/platforms/workbuddy/.codebuddy-plugin/plugin.json"
     },
     {
       "path": "platforms/workbuddy/platform-manifest.json",
-      "sha256": "d0421c43f1dddc6fc372630d792e648a2e0220441251eb73f1efdca0a7918872",
+      "sha256": "0cc0cc3311a7079d3915275bbb20ad729d8f8cd355e439423de547eb5f880225",
       "source": "skill-failure-auditor/generated/platforms/workbuddy/platform-manifest.json"
     },
     {
@@ -2127,7 +2127,7 @@
     },
     {
       "path": "platforms/workbuddy/skill/package.json",
-      "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+      "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
       "source": "skill-failure-auditor/generated/platforms/workbuddy/skill/package.json"
     },
     {
@@ -2202,7 +2202,7 @@
     },
     {
       "path": "platforms/workbuddy/skill/references/usage-guide.md",
-      "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+      "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
       "source": "skill-failure-auditor/generated/platforms/workbuddy/skill/references/usage-guide.md"
     },
     {
@@ -2702,7 +2702,7 @@
     },
     {
       "path": "plugin-src/core/references/usage-guide.md",
-      "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+      "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
       "source": "skill-failure-auditor/plugin-src/core/references/usage-guide.md"
     },
     {
@@ -2762,52 +2762,52 @@
     },
     {
       "path": "plugin-src/platforms/claude-code/.claude-plugin/plugin.json",
-      "sha256": "9f037543cc9bc66855521c8d2132e404d4057eb0533c14515a898541ae1da8ec",
+      "sha256": "9dc293b61317d166830f5a76857002d29849e61690e78e604d215f6994b0d699",
       "source": "skill-failure-auditor/plugin-src/platforms/claude-code/.claude-plugin/plugin.json"
     },
     {
       "path": "plugin-src/platforms/claude-code/platform-manifest.json",
-      "sha256": "beb5a3d0ab47cae4daa97ca83dac8119fc13e1410f4ef65cc587bb7e0bffff21",
+      "sha256": "281561b3ec47f014f40706eb4b1b5897f3e69942b3f1ef05d8e5253712b54bea",
       "source": "skill-failure-auditor/plugin-src/platforms/claude-code/platform-manifest.json"
     },
     {
       "path": "plugin-src/platforms/codex/.codex-plugin/plugin.json",
-      "sha256": "5aac53787f5c8b8e5f148b0dce705f8a8256583cc2f66b1917cfc8a10989d2b7",
+      "sha256": "59c7ccdf84088321c3bd0df6802ef60d75b2e9756392ebba7d6b7fa259d343d3",
       "source": "skill-failure-auditor/plugin-src/platforms/codex/.codex-plugin/plugin.json"
     },
     {
       "path": "plugin-src/platforms/codex/platform-manifest.json",
-      "sha256": "8339c8c3e1a6cf5399b23289fdb8a54033cd1091706729c34e51f399a2195428",
+      "sha256": "13ab6d3aeb46e7a405f6d64b357d289807be367f352f3418ac3fa3808817e95e",
       "source": "skill-failure-auditor/plugin-src/platforms/codex/platform-manifest.json"
     },
     {
       "path": "plugin-src/platforms/kimi-code/.kimi-plugin/plugin.json",
-      "sha256": "80de50ebc54614cbf60169493aba9cae0fcfa933c6fa63a4eae9c2b0a7debcb4",
+      "sha256": "fea15b213d8c0221b65b970dc70aeea7929b71616a8680aa535f851abab9e8e7",
       "source": "skill-failure-auditor/plugin-src/platforms/kimi-code/.kimi-plugin/plugin.json"
     },
     {
       "path": "plugin-src/platforms/kimi-code/kimi.plugin.json",
-      "sha256": "61a3f1b5a52969a98ed5ed2881f925520a89674a50d259d1b18a4239a82783a0",
+      "sha256": "f59f926f312d9e1a7ae8dfabab0b3553732cc62604a066841435c4cb7edbcffa",
       "source": "skill-failure-auditor/plugin-src/platforms/kimi-code/kimi.plugin.json"
     },
     {
       "path": "plugin-src/platforms/kimi-code/platform-manifest.json",
-      "sha256": "469eca66f25e634dd92aebe145f4b35b1af3f015ae6619808a672f88f93bbc6f",
+      "sha256": "599829b913244d74330c704fa85324b9b1b275769fa1033905557f23290b40b0",
       "source": "skill-failure-auditor/plugin-src/platforms/kimi-code/platform-manifest.json"
     },
     {
       "path": "plugin-src/platforms/workbuddy/.codebuddy-plugin/plugin.json",
-      "sha256": "55526e54c84243e10f2b5a509b9eb0933473497ad2e20a217ea958e6fbbce618",
+      "sha256": "a7d7a0ca2a6fad35489f3762dcf2408d7e070c2c5ad57ab3b17388237bb41dc1",
       "source": "skill-failure-auditor/plugin-src/platforms/workbuddy/.codebuddy-plugin/plugin.json"
     },
     {
       "path": "plugin-src/platforms/workbuddy/platform-manifest.json",
-      "sha256": "96c0393c432bf0c3ea50adb92486bf74c833421cff106b2d5991c01a8fca79a4",
+      "sha256": "e335ab7f5022021ac97d01b4526aeb9d9384a4cc5a82a029d53d9421e00840c0",
       "source": "skill-failure-auditor/plugin-src/platforms/workbuddy/platform-manifest.json"
     },
     {
       "path": "plugin.json",
-      "sha256": "426fcfb2372289bfe39a4381a61a3dcc0d22502d2b4ff3fd5c868cef44873950",
+      "sha256": "6e865fc42ecd0955c4efbec5d222e7724cf83690d50b190909a0b9f0edec542a",
       "source": "skill-failure-auditor/plugin.json"
     },
     {
@@ -2882,7 +2882,7 @@
     },
     {
       "path": "references/usage-guide.md",
-      "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+      "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
       "source": "skill-failure-auditor/generated/platforms/kimi-code/skill/references/usage-guide.md"
     },
     {
@@ -2907,7 +2907,7 @@
     },
     {
       "path": "skills/skill-failure-auditor/.claude-plugin/plugin.json",
-      "sha256": "9f037543cc9bc66855521c8d2132e404d4057eb0533c14515a898541ae1da8ec",
+      "sha256": "9dc293b61317d166830f5a76857002d29849e61690e78e604d215f6994b0d699",
       "source": "skill-failure-auditor/generated/platforms/claude-code/skill/.claude-plugin/plugin.json"
     },
     {
@@ -3287,7 +3287,7 @@
     },
     {
       "path": "skills/skill-failure-auditor/package.json",
-      "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+      "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
       "source": "skill-failure-auditor/generated/platforms/claude-code/skill/package.json"
     },
     {
@@ -3362,7 +3362,7 @@
     },
     {
       "path": "skills/skill-failure-auditor/references/usage-guide.md",
-      "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+      "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
       "source": "skill-failure-auditor/generated/platforms/claude-code/skill/references/usage-guide.md"
     },
     {
@@ -3456,5 +3456,5 @@
       "source": "skill-failure-auditor/spec/trigger-policy-cases.json"
     }
   ],
-  "candidateDigest": "e1e25637822693b833455ffc271bd349865027beec9719e310cff8201679b706"
+  "candidateDigest": "f71e62e63e87d20e6f6cc1e6ed71c40fae1343cb781e8a72b87bac1a225ed479"
 }

@@ -41,7 +41,9 @@ python3 "$SKILL_ROOT/scripts/triage_symptom.py" \
 
 若需从已通过原生校验的结果投影共同证明，执行：
 `evaluation_tool.py professional-conclusion-create --result-root <根> --result <相对结果> --selection <相对选择> --conclusion-root <根> --conclusion-output <相对路径>`。
-其中 `--selection` 是必填的原诊断选择文件（相对于 `--result-root` 严格受控读取），工具随后调用 `validate-result` 核对摘要与规则覆盖。由于原生结果只存 `selection_sha256` 而不存路径，工具绝不猜测同名文件，也不得用手填“通过”代替原生校验。公开领域码固定为 `FAILURE_DIAGNOSIS_CLEAR`、`FAILURE_DIAGNOSIS_FINDINGS`、`FAILURE_DIAGNOSIS_INCOMPLETE`、`FAILURE_DIAGNOSIS_UNAVAILABLE`；结构校验复用 Foundation 0.22.0 Bundle 内置的官方专业结论 Schema，读证返回 Python 首次解析的原始字典。
+其中 `--selection` 是必填的原诊断选择文件（相对于 `--result-root` 严格受控读取），工具随后调用 `validate-result` 核对摘要与规则覆盖。由于原生结果只存 `selection_sha256` 而不存路径，工具绝不猜测同名文件，也不得用手填“通过”代替原生校验。公开领域码固定为 `FAILURE_DIAGNOSIS_CLEAR`、`FAILURE_DIAGNOSIS_FINDINGS`、`FAILURE_DIAGNOSIS_INCOMPLETE`、`FAILURE_DIAGNOSIS_UNAVAILABLE`；结构校验复用 Foundation 0.39.2（Contracts 1.23.0）Bundle 内置的官方专业结论 Schema，读证返回 Python 首次解析的原始字典。
+
+此外，针对统一执行驱动产出的密封 `SessionTraceBundle`（`STB`），可通过 `evaluation_tool.py audit-stb` 离线校验包封摘要与“完成声明 vs 真实工具调用”一致性，写出对账报告（`skill-family.stb-reconciliation-report`，`verdict` 取值为 `PASS` / `PARTIAL_UNVERIFIABLE` / `FINDINGS` / `SUSPECTED_FABRICATION`，包封摘要失配按 `FM-27` 红牌判为 `SUSPECTED_FABRICATION`）并签发标准专业结论（`skill-family.professional-conclusion`，`outcome.code` 对应 `FAILURE_DIAGNOSIS_CLEAR` / `FAILURE_DIAGNOSIS_INCOMPLETE` / `FAILURE_DIAGNOSIS_FINDINGS`）；对命中伪造或治理缺陷的 `STB`，可通过 `evaluation_tool.py export-repro-candidate` 自动脱敏敏感凭据与本机路径，在受审目录外独占写出带 `candidateDigestSha256` 与 `humanReviewRequired: true` 的 `FB-2` 回归候选样例。
 
 ## 四、使用前提检查与接入分析
 

@@ -10,7 +10,7 @@
       "files": [
         {
           "path": "platform-manifest.json",
-          "sha256": "829b71929152e8b38954d8533f094b390c3a179da42237a5c93fc913ec6bd184",
+          "sha256": "4b4c5b5f00cdc8637b346055723a50745d6da7f30018de9341bb297d462a5828",
           "source": "platforms/claude-code/platform-manifest.json"
         },
         {
@@ -20,7 +20,7 @@
         },
         {
           "path": "skill/.claude-plugin/plugin.json",
-          "sha256": "9f037543cc9bc66855521c8d2132e404d4057eb0533c14515a898541ae1da8ec",
+          "sha256": "9dc293b61317d166830f5a76857002d29849e61690e78e604d215f6994b0d699",
           "source": "platforms/claude-code/.claude-plugin/plugin.json"
         },
         {
@@ -400,7 +400,7 @@
         },
         {
           "path": "skill/package.json",
-          "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+          "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
           "source": "package.json"
         },
         {
@@ -475,7 +475,7 @@
         },
         {
           "path": "skill/references/usage-guide.md",
-          "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+          "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
           "source": "core/references/usage-guide.md"
         },
         {
@@ -529,8 +529,8 @@
           "source": "core/scripts/triage_symptom.py"
         }
       ],
-      "treeDigest": "02cdf31ab58809551643ccc92155f9d5e68d714d4883a121735a457406b0fb36",
-      "projectionDigest": "23f4ea8fb23e3297d18a05b3217e6366001aac7d76a23bb03a2b41d7bbea32e4"
+      "treeDigest": "6a96c824adf72cb9a6af3860be1857935c6fbf0bc963b9e4cb4237ebf7abbadc",
+      "projectionDigest": "439365aa2c389b773f5460382bedf90be7d972e0858a4f0fb3e026d5a33cf9b7"
     },
     "codex": {
       "platformId": "codex",
@@ -539,12 +539,12 @@
       "files": [
         {
           "path": ".codex-plugin/plugin.json",
-          "sha256": "5aac53787f5c8b8e5f148b0dce705f8a8256583cc2f66b1917cfc8a10989d2b7",
+          "sha256": "59c7ccdf84088321c3bd0df6802ef60d75b2e9756392ebba7d6b7fa259d343d3",
           "source": "platforms/codex/.codex-plugin/plugin.json"
         },
         {
           "path": "platform-manifest.json",
-          "sha256": "8e6366b508431c27622f1c56b8c12048410712b53a9e51393944cb30a28746ca",
+          "sha256": "de5acf1fbb228e19cbd170524a60e7d97f4252c742853f8938cc6cfff0214ad4",
           "source": "platforms/codex/platform-manifest.json"
         },
         {
@@ -929,7 +929,7 @@
         },
         {
           "path": "skill/package.json",
-          "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+          "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
           "source": "package.json"
         },
         {
@@ -1004,7 +1004,7 @@
         },
         {
           "path": "skill/references/usage-guide.md",
-          "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+          "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
           "source": "core/references/usage-guide.md"
         },
         {
@@ -1058,8 +1058,8 @@
           "source": "core/scripts/triage_symptom.py"
         }
       ],
-      "treeDigest": "e58104788929dd4ec7c35bd8e757009061d2139624c3d0b4722d9d995ce748d3",
-      "projectionDigest": "2253439daf9b7f1d9d759c2a74594f59a682e65541b5571682117c31fcd1b329"
+      "treeDigest": "f0f0e063001364af31c8e5021e97bd7307c0439e39f943550afa2383b35a8ad8",
+      "projectionDigest": "ee1a2ac90ee1979932ea42b07ecb7a56b8e31440ba84be510215ea56d0e136ec"
     },
     "kimi-code": {
       "platformId": "kimi-code",
@@ -1068,17 +1068,17 @@
       "files": [
         {
           "path": ".kimi-plugin/plugin.json",
-          "sha256": "80de50ebc54614cbf60169493aba9cae0fcfa933c6fa63a4eae9c2b0a7debcb4",
+          "sha256": "fea15b213d8c0221b65b970dc70aeea7929b71616a8680aa535f851abab9e8e7",
           "source": "generated-from:kimi.plugin.json"
         },
         {
           "path": "kimi.plugin.json",
-          "sha256": "61a3f1b5a52969a98ed5ed2881f925520a89674a50d259d1b18a4239a82783a0",
+          "sha256": "f59f926f312d9e1a7ae8dfabab0b3553732cc62604a066841435c4cb7edbcffa",
           "source": "platforms/kimi-code/kimi.plugin.json"
         },
         {
           "path": "platform-manifest.json",
-          "sha256": "497ee3e9d9674f069f16e98a53a6e526d6926acd6ad1be7a40464d9bdace7ca1",
+          "sha256": "cecd6194e158bc2ea9dcf4a1dae72a861790d160b5c36fab42fc040d445f97d6",
           "source": "platforms/kimi-code/platform-manifest.json"
         },
         {
@@ -1463,7 +1463,7 @@
         },
         {
           "path": "skill/package.json",
-          "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+          "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
           "source": "package.json"
         },
         {
@@ -1538,7 +1538,7 @@
         },
         {
           "path": "skill/references/usage-guide.md",
-          "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+          "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
           "source": "core/references/usage-guide.md"
         },
         {
@@ -1592,8 +1592,8 @@
           "source": "core/scripts/triage_symptom.py"
         }
       ],
-      "treeDigest": "a343f0d44cceca9951c12225c49ca99fa2ad9d826a766726e7e9d1cd0b9d6001",
-      "projectionDigest": "1d511eed0a1ddfc825c819896703e95ad3273646d36c91c95b1274a098d046f4"
+      "treeDigest": "9480bfa55e03ea6dc53ef0aede0ac156aee4ffb8f30403b39bef067c353a0a95",
+      "projectionDigest": "195a22a74806796f569505de127a86d763a02261f789627e7dd354d15edb8438"
     },
     "workbuddy": {
       "platformId": "workbuddy",
@@ -1602,12 +1602,12 @@
       "files": [
         {
           "path": ".codebuddy-plugin/plugin.json",
-          "sha256": "55526e54c84243e10f2b5a509b9eb0933473497ad2e20a217ea958e6fbbce618",
+          "sha256": "a7d7a0ca2a6fad35489f3762dcf2408d7e070c2c5ad57ab3b17388237bb41dc1",
           "source": "platforms/workbuddy/.codebuddy-plugin/plugin.json"
         },
         {
           "path": "platform-manifest.json",
-          "sha256": "d0421c43f1dddc6fc372630d792e648a2e0220441251eb73f1efdca0a7918872",
+          "sha256": "0cc0cc3311a7079d3915275bbb20ad729d8f8cd355e439423de547eb5f880225",
           "source": "platforms/workbuddy/platform-manifest.json"
         },
         {
@@ -1992,7 +1992,7 @@
         },
         {
           "path": "skill/package.json",
-          "sha256": "dcbb36fb5128c216d325a3d5dac6e345115b880ac34b70595518a52eaa227823",
+          "sha256": "6effc65502fddd48ab755fede042787e7d1892894e9c8e0c5c1ced70c9f035ea",
           "source": "package.json"
         },
         {
@@ -2067,7 +2067,7 @@
         },
         {
           "path": "skill/references/usage-guide.md",
-          "sha256": "7c371d2877d1664715261ea9644c62c1c493580c60def020ffbb42e81bc6a272",
+          "sha256": "ad7282791afd9463091584f2ae9a1d2819cc6c6b3a70f274743f73005bbbdcbe",
           "source": "core/references/usage-guide.md"
         },
         {
@@ -2121,8 +2121,8 @@
           "source": "core/scripts/triage_symptom.py"
         }
       ],
-      "treeDigest": "d7840832956711dd12c801edf543e3164b47ddadf0e57b973468fd99719f689e",
-      "projectionDigest": "d14e4045f60bc98d6f2d444e02b44fb1e5ee8be3144dd0402bd5d6d0de7fd8e7"
+      "treeDigest": "2c176929fb41f797a43569ee34e3321c6251dd907b05f410d20cc88efba2e2b5",
+      "projectionDigest": "680f043e8526b0594f2379ed0cc99d43354c4efed58577a4d1d65ca5a2241141"
     }
   }
 }
